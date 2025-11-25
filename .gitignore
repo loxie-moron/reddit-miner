@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Data files (large, generated)
+data/
+
+# Credentials (DO NOT COMMIT)
+config.py
+
+# Progress/state files
+progress.json
+errors.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
